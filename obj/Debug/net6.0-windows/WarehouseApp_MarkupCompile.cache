@@ -1,0 +1,20 @@
+﻿WarehouseApp
+
+
+winexe
+C#
+.cs
+D:\Kyrsovaya Project\obj\Debug\net6.0-windows\
+WarehouseApp
+none
+false
+TRACE;DEBUG;NET;NET6_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Kyrsovaya Project\App.xaml
+71328441405
+
+10-1503926298
+1961733456558
+CellsWindow.xaml;InventoryWindow.xaml;MainWindow.xaml;MovementsWindow.xaml;ProductsWindow.xaml;StockWindow.xaml;ZonesWindow.xaml;
+
+False
+

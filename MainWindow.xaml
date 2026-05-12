@@ -1,0 +1,35 @@
+<Window x:Class="WarehouseApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Складской учёт" Height="480" Width="340"
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Система складского учёта"
+                   FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"
+                   Margin="0,20,0,20"/>
+
+        <StackPanel Grid.Row="1" Orientation="Vertical"
+                    HorizontalAlignment="Center" VerticalAlignment="Top"
+                    Margin="0,0,0,20">
+
+            <Button Content="Товары" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="ProductsButton_Click"/>
+            <Button Content="Зоны склада" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="ZonesButton_Click"/>
+            <Button Content="Ячейки хранения" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="CellsButton_Click"/>
+            <Button Content="Остатки / Партии" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="StockButton_Click"/>
+            <Button Content="Журнал движений" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="MovementsButton_Click"/>
+            <Button Content="Инвентаризация" Width="200" Height="40" Margin="0,8,0,0"
+                    Click="InventoryButton_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

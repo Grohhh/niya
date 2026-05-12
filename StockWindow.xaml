@@ -1,0 +1,44 @@
+<Window x:Class="WarehouseApp.StockWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Остатки (FIFO / FEFO)" Height="560" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,8">
+            <Label Content="Алгоритм подбора:"/>
+            <RadioButton x:Name="FifoRadio" Content="FIFO" IsChecked="True"
+                         VerticalAlignment="Center" Margin="6,0,16,0"/>
+            <RadioButton x:Name="FefoRadio" Content="FEFO"
+                         VerticalAlignment="Center" Margin="0,0,16,0"/>
+            <Button Content="Показать" Width="100" Height="28" Click="ShowButton_Click"/>
+        </StackPanel>
+
+        <DataGrid x:Name="StockGrid" Grid.Row="1" AutoGenerateColumns="True"
+                  IsReadOnly="True" Margin="0,0,0,10" SelectionMode="Single"/>
+
+        <StackPanel Grid.Row="2">
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,4">
+                <Label Content="Товар (ID):" Width="85"/>
+                <TextBox x:Name="ProductIdBox" Width="60" Margin="4,0,0,0"/>
+                <Label Content="Ячейка (ID):" Width="90" Margin="10,0,0,0"/>
+                <TextBox x:Name="CellIdBox" Width="60" Margin="4,0,0,0"/>
+                <Label Content="Партия №:" Width="80" Margin="10,0,0,0"/>
+                <TextBox x:Name="BatchNumBox" Width="100" Margin="4,0,0,0"/>
+                <Label Content="Кол-во:" Width="60" Margin="10,0,0,0"/>
+                <TextBox x:Name="QtyBox" Width="60" Margin="4,0,0,0"/>
+                <Label Content="Срок год.:" Width="75" Margin="10,0,0,0"/>
+                <DatePicker x:Name="ExpiryPicker" Width="110" Margin="4,0,0,0"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button Content="Добавить партию" Width="130" Height="30" Margin="0,0,8,0" Click="AddBatchButton_Click"/>
+                <Button Content="Удалить партию"  Width="130" Height="30" Click="DeleteBatchButton_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
